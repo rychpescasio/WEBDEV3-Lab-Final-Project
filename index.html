@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Barangay Information System</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app"></div>
+<dialog id="dlg"></dialog>
+<div id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="sample.js"></script>
+<script src="app.js"></script>
+<script>
+window.addEventListener('load', function () {
+  var app = document.getElementById('app');
+  if (!app.innerHTML.trim()) app.innerHTML = '<p style="font-family:sans-serif;padding:24px">The app did not load. Make sure these 5 files are in the same folder: index.html, styles.css, app.js, config.js (not .json) and sample.js (not .json).</p>';
+});
+</script>
+</body>
+</html>
